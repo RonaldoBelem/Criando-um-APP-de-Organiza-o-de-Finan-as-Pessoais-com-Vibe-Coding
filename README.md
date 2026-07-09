@@ -56,19 +56,11 @@ Plano de MVP (Produto Mínimo Viável):
 
 ## 💬 Interações com o Lovable
 
-> Crie um app de finanças pessoais com base no seguinte PRD (Product Requirements Document): {PRD}
-
-Resultado final no Lovable: https://easy-cash-chat.lovable.app/
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d889d38-b6f0-408b-b6fa-97c42a37b8c0" />
 
 
 ---
-
-## 🎯 Resultado Final
-
-Acesse o protótipo funcional no Lovable:  
-**[conversa-fin-amigo.lovable.app](https://conversa-fin-amigo.lovable.app/)**
 
 <img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/88ef611d-970e-4377-918a-918714311218" />
 
